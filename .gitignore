@@ -1,0 +1,6 @@
+# Ignore everything in C:\kec except the SmartRent projects
+/*
+!.gitignore
+!README.md
+!/smartrent-backend/
+!/smartrent-frontend/

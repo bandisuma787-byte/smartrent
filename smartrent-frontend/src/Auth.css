@@ -1,0 +1,151 @@
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  background: linear-gradient(135deg, #e5f5ef, #f7faf8);
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 450px;
+  background: white;
+  padding: 36px;
+  border-radius: 18px;
+  box-shadow: 0 12px 40px #00000014;
+}
+
+.auth-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.auth-back-btn {
+  background: #e9f6f1;
+  color: #138c70;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.auth-card h1 {
+  color: #173c32;
+  margin: 0;
+  font-size: 26px;
+}
+
+.auth-card h1 span {
+  color: #16a085;
+}
+
+.auth-card h2 {
+  margin-bottom: 8px;
+  color: #173c32;
+}
+
+.auth-subtitle {
+  color: #6b7b75;
+  margin-bottom: 18px;
+  font-size: 14px;
+}
+
+.auth-error {
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-bottom: 14px;
+}
+
+.auth-card input,
+.auth-card select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d5e0dc;
+  border-radius: 9px;
+  margin: 8px 0;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+.auth-card label {
+  display: block;
+  margin-top: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #2f463f;
+}
+
+.auth-submit-btn {
+  width: 100%;
+  padding: 14px;
+  background: #138c70;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  margin-top: 18px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.auth-submit-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.demo-box {
+  margin-top: 18px;
+  padding: 12px;
+  background: #f3faf7;
+  border: 1px dashed #9dd3c2;
+  border-radius: 10px;
+}
+
+.demo-box p {
+  font-size: 12px;
+  color: #49665c;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.demo-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.demo-btn {
+  flex: 1;
+  padding: 8px 10px;
+  border: 1px solid #138c70;
+  background: white;
+  color: #138c70;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.demo-btn:hover {
+  background: #138c70;
+  color: white;
+}
+
+.auth-switch {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 14px;
+  color: #556660;
+}
+
+.auth-switch span {
+  color: #138c70;
+  cursor: pointer;
+  font-weight: bold;
+}
